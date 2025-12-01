@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  background-color: #1b1b32;
+  color: #fff;
+}
+
+main {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  height: 100vh;
+}
+
+main div {
+  width: 100%;
+}
+
+h1 {
+  font-family: "Noto Serif", serif;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.container,
+#output {
+  background-color: #3b3b4f;
+  border: 4px solid #fff;
+  padding: 1.5rem;
+  width: 100%;
+  margin: auto;
+}
+
+.container {
+  margin-bottom: 1rem;
+}
+
+#output {
+  font-size: 2.5rem;
+}
+
+p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+input,
+button {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+}
+
+#number {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+#number:focus {
+  outline: 2px solid #198eee;
+}
+
+#convert-btn {
+  background-color: #ffb83c;
+  border: 4px solid #faa322;
+  font-size: 1.5rem;
+}
+
+#convert-btn:hover {
+  cursor: pointer;
+}
+
+/* Media Queries */
+
+@media screen and (min-width: 640px) {
+  main div {
+    max-width: 450px;
+  }
+}
